@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**muhammadmoosakhan12/muhammadmoosakhan12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Muhammad Moosa!
 
-Here are some ideas to get you started:
+💻 Who am I?
+Web Developer & aspiring Software Engineer from Pakistan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 What am I working on?
+Building real-world web projects and improving my JavaScript skills.
+
+🛠️ What do I use?
+HTML • CSS • JavaScript • Git • GitHub
+
+📚 What am I learning?
+Modern web development and moving toward full-stack development.
+
+🔗 Find me:
+LinkedIn • GitHub
