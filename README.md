@@ -1,18 +1,15 @@
 ## Hi there 👋
 
-I'm Muhammad Moosa!
+👋 Hey there! 👋
 
-💻 Who am I?
-Web Developer & aspiring Software Engineer from Pakistan.
+<h1>
+  Hey, I'm <span style="color: #0969DA;">Muhammad Moosa</span> 👋
+</h1>
 
-🚀 What am I working on?
-Building real-world web projects and improving my JavaScript skills.
+a web developer from Pakistan, focused on building clean and practical web experiences.
 
-🛠️ What do I use?
-HTML • CSS • JavaScript • Git • GitHub
+I work with HTML, CSS, JavaScript, Git, and GitHub, while continuously improving my development skills.
 
-📚 What am I learning?
-Modern web development and moving toward full-stack development.
+I enjoy turning ideas into real projects and learning through building.
 
-🔗 Find me:
-LinkedIn • GitHub
+🚀 Currently building, learning, and growing toward software engineering.
