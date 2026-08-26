@@ -1,34 +1,24 @@
 ## Hi there 👋
 
+I'm Hey, I'm <h3><a href="https://github.com/YOUR-USERNAME">Muhammad Moosa</a> 👋</h3>, a web developer from Pakistan.
 
-# GitHub Profile README
+I build clean, practical web experiences using **HTML, CSS, and JavaScript**. I also use **Git, GitHub, and VS Code** for my projects.
 
-### Hey there! 👋
-
-I'm **Muhammad Moosa**, a web developer from Pakistan.
-
-I mostly work with **HTML, CSS, and JavaScript**, and I enjoy building clean and practical web experiences.
-
-I also use **Git and GitHub** to manage my projects and keep learning through real-world practice.
-
-This is my personal profile where I'll be sharing projects, experiments, and things I'm currently working on. Everything here is built while learning and improving my development skills.
+Currently improving my JavaScript skills and working toward becoming a **software engineer**.
 
 ---
 
 ## 🛠️ Tools & Tech
 
-* HTML
-* CSS
-* JavaScript
-* Git
-* GitHub
+* HTML, CSS, JavaScript
+* Git & GitHub
 * VS Code
 
 ---
 
 ## 🧑‍💻 A Bit About Me
 
-* 💻 I enjoy building websites and learning by doing
-* 🌱 Currently improving my JavaScript and web development skills
-* 🚀 Working toward becoming a software engineer
-* 🧠 I like keeping things simple, practical, and easy to understand
+* 💻 I enjoy building websites
+* 🌱 Always learning and improving
+* 🚀 Working toward software engineering
+
