@@ -1,10 +1,9 @@
 ## Hi there 👋
 
-👋 Hey there! 👋
 
-<h1>
-  Hey, I'm <span style="color: #0969DA;">Muhammad Moosa</span> 👋
-</h1>
+<p>
+  Hey, I'm <span style="color: #0000FF;">Muhammad Moosa</span> 👋
+</p>
 
 a web developer from Pakistan, focused on building clean and practical web experiences.
 
