@@ -1,6 +1,6 @@
-## Hi there 👋
+## Hey there 👋
 
-<h5>Hey, I'm <a href="https://github.com/YOUR-USERNAME">Muhammad Moosa Khan</a> 👋</h5>, a web developer from Pakistan.
+<h5>I'm <a href="https://github.com/YOUR-USERNAME">Muhammad Moosa Khan</a> 👋</h5>, a web developer from Pakistan.
 
 I build clean, practical web experiences using **HTML, CSS, and JavaScript**. I also use **Git, GitHub, and VS Code** for my projects.
 
