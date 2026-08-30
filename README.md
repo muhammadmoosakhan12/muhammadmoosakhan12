@@ -1,4 +1,5 @@
-### Muhammad Moosa Khan
+Hey👋
+*I'm Muhammad Moosa Khan*
 
 I'm building my web development skills from the ground up — HTML and CSS right now, JavaScript coming next.
 Every project here is something I actually built and understood, not copy-pasted.
